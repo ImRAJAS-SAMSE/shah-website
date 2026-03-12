@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/600.css";
+@import "@fontsource/playfair-display/700.css";
+
+/* ─── Design Tokens (Tailwind v4 @theme) ─── */
+@theme {
+  --color-navy-950: #050d1a;
+  --color-navy-900: #0a1628;
+  --color-navy-800: #0f2035;
+  --color-navy-700: #162d4a;
+  --color-navy-600: #1e3a5f;
+  --color-navy-500: #2a4f7a;
+  --color-navy-400: #3d6a9e;
+  --color-navy-300: #5a8abf;
+  --color-navy-200: #8db3d9;
+  --color-navy-100: #c5d9ed;
+  --color-navy-50: #eaf1f8;
+
+  --color-gold-900: #6b5a1e;
+  --color-gold-800: #8a7425;
+  --color-gold-700: #a8902e;
+  --color-gold-600: #c8a951;
+  --color-gold-500: #d4b85c;
+  --color-gold-400: #e0c96e;
+  --color-gold-300: #e8d68d;
+  --color-gold-200: #f0e4b3;
+  --color-gold-100: #f7f0d6;
+  --color-gold-50: #fcfaef;
+
+  --color-slate-950: #0c0f17;
+  --color-slate-900: #111827;
+  --color-slate-800: #1e293b;
+  --color-slate-700: #334155;
+  --color-slate-600: #475569;
+  --color-slate-500: #64748b;
+  --color-slate-400: #94a3b8;
+  --color-slate-300: #cbd5e1;
+  --color-slate-200: #e2e8f0;
+  --color-slate-100: #f1f5f9;
+  --color-slate-50: #f8fafc;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ─── Base Reset ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--color-slate-800);
+  background-color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── Selection ─── */
+::selection {
+  background-color: var(--color-gold-600);
+  color: var(--color-navy-950);
+}
+
+/* ─── Custom Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-slate-100);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-navy-400);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-navy-600);
+}
+
+/* ─── Utility Classes ─── */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(10, 22, 40, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, var(--color-gold-600) 0%, var(--color-gold-400) 50%, var(--color-gold-600) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-hero {
+  background: linear-gradient(165deg, var(--color-navy-950) 0%, var(--color-navy-900) 40%, var(--color-navy-800) 100%);
+}
+
+/* Subtle animated grid pattern overlay */
+.hero-pattern {
+  background-image:
+    linear-gradient(rgba(200, 169, 81, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200, 169, 81, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Glowing accent line */
+.glow-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--color-gold-600) 20%,
+    var(--color-gold-400) 50%,
+    var(--color-gold-600) 80%,
+    transparent 100%
+  );
+  opacity: 0.5;
+}

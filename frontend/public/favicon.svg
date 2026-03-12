@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#0a1628"/>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#d4a843" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- Pillar / column base -->
+  <rect x="29.5" y="18" width="5" height="28" rx="1" fill="#d4a843"/>
+
+  <!-- Top beam -->
+  <rect x="14" y="16" width="36" height="4" rx="2" fill="#d4a843"/>
+
+  <!-- Left scale pan -->
+  <path d="M14 20 L10 32 C10 35 16 35 18 35 C20 35 24 35 24 32 L20 20" fill="none" stroke="#c9975c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right scale pan -->
+  <path d="M44 20 L40 32 C40 35 46 35 48 35 C50 35 54 35 54 32 L50 20" fill="none" stroke="#c9975c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Fulcrum triangle -->
+  <polygon points="32,12 28,18 36,18" fill="#d4a843"/>
+
+  <!-- Base pedestal -->
+  <rect x="22" y="46" width="20" height="4" rx="2" fill="#d4a843"/>
+  <rect x="26" y="43" width="12" height="5" rx="1" fill="#c9975c"/>
+
+  <!-- SS initials -->
+  <text x="32" y="56" text-anchor="middle" font-family="Georgia,serif" font-size="7" font-weight="bold" fill="#d4a843" letter-spacing="1">SS</text>
+</svg>
